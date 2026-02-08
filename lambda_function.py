@@ -18,5 +18,7 @@ def lambda_handler(event, context):
         )
     return {
         "statusCode": 200,
-        "body": "Processed data stored"
+        "body": "Processed data stored – updated via CI/CD"
+
     }
+
