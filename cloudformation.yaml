@@ -1,0 +1,6 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Event Driven Pipeline IaC
+
+Resources:
+  DemoBucket:
+    Type: AWS::S3::Bucket
